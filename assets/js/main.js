@@ -1,4 +1,4 @@
-﻿/* Kelvyn Studio â€” shared site behaviour: theme toggle, nav, TOC, progress, reveal */
+﻿/* Kelvyn Studio — shared site behaviour: theme toggle, nav, TOC, progress, reveal */
 (function () {
   "use strict";
 
