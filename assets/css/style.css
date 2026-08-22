@@ -1,11 +1,11 @@
-/* ============================================================
-   KREATE STUDIO — shared design system
-   Palette: #202C44 · #242b36 · #d3ccb0 · #7b8a90 · #000 · #fff · #111317
+﻿/* ============================================================
+   KELVYN STUDIO â€” shared design system
+   Palette: #202C44 Â· #242b36 Â· #d3ccb0 Â· #7b8a90 Â· #000 Â· #fff Â· #111317
    ============================================================ */
 
 /* ---------- Tokens ---------- */
 :root{
-  /* raw palette (do not use directly in components — use semantic tokens) */
+  /* raw palette (do not use directly in components â€” use semantic tokens) */
   --navy:#202C44;
   --slate:#242b36;
   --sand:#d3ccb0;
@@ -14,7 +14,7 @@
   --black:#000000;
   --white:#ffffff;
 
-  /* semantic tokens — dark theme (default) */
+  /* semantic tokens â€” dark theme (default) */
   --bg:var(--ink);
   --bg-elevated:var(--navy);
   --bg-elevated-2:var(--slate);
@@ -282,7 +282,7 @@ em{font-style:italic;color:var(--muted);}
 }
 
 /* ============================================================
-   DOC SHELL — sidebar TOC + content
+   DOC SHELL â€” sidebar TOC + content
    ============================================================ */
 .doc-shell{
   max-width:var(--maxw);margin:0 auto;padding:44px 24px 0;

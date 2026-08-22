@@ -1,8 +1,8 @@
-/* Kreate Studio — shared site behaviour: theme toggle, nav, TOC, progress, reveal */
+﻿/* Kelvyn Studio â€” shared site behaviour: theme toggle, nav, TOC, progress, reveal */
 (function () {
   "use strict";
 
-  var THEME_KEY = "kreate-theme";
+  var THEME_KEY = "kelvyn-theme";
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- Theme toggle ---------- */
